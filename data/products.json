@@ -1,13 +1,13 @@
 {
  "shop": "BPO",
  "source": "https://drive.google.com/drive/folders/1V_dH7noHiDZhiVaXG6czkIURU9CmsvZu",
- "updated": "2026-10-31 22:48",
+ "updated": "2026-12-08 09:46",
  "localImages": false,
- "total": 964,
+ "total": 988,
  "groups": [
   {
    "name": "คันเบ็ด",
-   "count": 123,
+   "count": 121,
    "types": [
     {
      "name": "คันUL",
@@ -39,7 +39,7 @@
     },
     {
      "name": "คันเบ็ดไฟเบอร์โปร่งและตัน",
-     "count": 16
+     "count": 14
     },
     {
      "name": "แสตนวางคัน",
@@ -49,11 +49,11 @@
   },
   {
    "name": "รอก",
-   "count": 68,
+   "count": 70,
    "types": [
     {
      "name": "รอกสปินนิ่ง",
-     "count": 31
+     "count": 30
     },
     {
      "name": "รอกหยดน้ำชิมาโน่",
@@ -61,11 +61,11 @@
     },
     {
      "name": "รอกหยดน้ำทั่วไป",
-     "count": 14
+     "count": 15
     },
     {
      "name": "รอกหยดน้ำไดว่า",
-     "count": 3
+     "count": 5
     },
     {
      "name": "รอกเบท",
@@ -93,11 +93,11 @@
   },
   {
    "name": "เหยื่อปลอม",
-   "count": 439,
+   "count": 467,
    "types": [
     {
      "name": "กบยางเข้าใหม่",
-     "count": 8
+     "count": 19
     },
     {
      "name": "กบโดด กบส่าย",
@@ -105,7 +105,7 @@
     },
     {
      "name": "กระดี่",
-     "count": 36
+     "count": 37
     },
     {
      "name": "บัสเบทและสปินเนอร์",
@@ -113,7 +113,7 @@
     },
     {
      "name": "ปลายาง",
-     "count": 29
+     "count": 28
     },
     {
      "name": "ป๊อปเปอร์ (Popper)",
@@ -129,7 +129,7 @@
     },
     {
      "name": "เหยื่อกบยาง",
-     "count": 180
+     "count": 195
     },
     {
      "name": "เหยื่อจิ๊ก",
@@ -141,7 +141,7 @@
     },
     {
      "name": "เหยื่อยางฉีด",
-     "count": 62
+     "count": 64
     },
     {
      "name": "เหยื่อเพนซิล",
@@ -259,11 +259,11 @@
   },
   {
    "name": "สินค้าเข้าใหม่",
-   "count": 12,
+   "count": 8,
    "types": [
     {
      "name": "สินค้าเข้าใหม่",
-     "count": 12
+     "count": 8
     }
    ]
   }
@@ -688,29 +688,20 @@
    "note": "ขนาด 7 ฟุต สองก้อน"
   },
   {
-   "id": "18SMEH5jufaGF80Grb580HCts0ZD9fytS",
-   "name": "คัน SHOTGUN",
+   "id": "1r3ulh1Xyu9sxoVL0rc8vREnRbTNH3wp3",
+   "name": "คัน SHOTGUN4ฟุต1",
    "code": "",
    "noname": false,
-   "file": "คัน SHOTGUN 3.jpg",
+   "file": "คัน SHOTGUN4ฟุต1.jpg",
    "group": "คันเบ็ด",
    "folder": "คันเบ็ด",
    "type": "คันตกกุ้ง",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2024-09-16",
-   "options": [
-    {
-     "name": "ขนาด 2.9หลุต",
-     "price": 260.0
-    },
-    {
-     "name": "ขนาด 4หลุต",
-     "price": 280.0
-    }
-   ],
-   "note": "คันตกกุ้ง/ตกปลาหน้าผา สู่เป้า ปากช้อน ทุ่นลอยตัว ลื่น; ราคาส่งแยกตามขนาด"
+   "date": "2026-11-13",
+   "price": 280.0,
+   "note": "ราคาส่ง 280 บาท ต่อชุด (ชุด 4 ตอน)"
   },
   {
    "id": "1ZxReSSxWMZ6WPC43uM1NXwhC1LtV8Wrx",
@@ -2363,38 +2354,6 @@
    ]
   },
   {
-   "id": "1PYl-ll31w9VGu0DK2PgKLA7fRUNeztwZ",
-   "name": "คันตัน Cool8",
-   "code": "",
-   "noname": false,
-   "file": "คันตัน Cool8.jpg.png",
-   "group": "คันเบ็ด",
-   "folder": "คันเบ็ด",
-   "type": "คันเบ็ดไฟเบอร์โปร่งและตัน",
-   "sub": "",
-   "new": false,
-   "open": false,
-   "date": "2025-09-27",
-   "price": 80.0,
-   "note": "ขนาด 5 ฟุต"
-  },
-  {
-   "id": "14AspopKv1Ry5ZF_5LvRIoC_S6TkUwm_1",
-   "name": "คันตัน Crocodile165",
-   "code": "",
-   "noname": false,
-   "file": "คันตัน Crocodile165 3.jpg",
-   "group": "คันเบ็ด",
-   "folder": "คันเบ็ด",
-   "type": "คันเบ็ดไฟเบอร์โปร่งและตัน",
-   "sub": "",
-   "new": false,
-   "open": false,
-   "date": "2022-11-24",
-   "price": 85.0,
-   "note": "ขนาด 5.6 ฟุต"
-  },
-  {
    "id": "1uPUtzcuoOHPYC9LuhLBGgnWaIi6xzbPO",
    "name": "คันตัน Iceland 1.35m",
    "code": "",
@@ -2887,22 +2846,6 @@
    "note": "ยกลัง 60 ตัว ตัวละ 45 (คละสี)"
   },
   {
-   "id": "1l0N7f9JH9TgKtmuEIYwivgh0o8VxZ-Up",
-   "name": "รอก JS100",
-   "code": "",
-   "noname": false,
-   "file": "รอก JS100 2.jpg",
-   "group": "รอก",
-   "folder": "รอกสปินนิ่ง",
-   "type": "รอกสปินนิ่ง",
-   "sub": "",
-   "new": false,
-   "open": false,
-   "date": "2026-06-16",
-   "price": 70.0,
-   "note": "ยกลัง 60 ตัว ตัวละ 65 (คละสี)"
-  },
-  {
    "id": "1GP7HuMOcJnQ0Iv2irY-kupPy1FJ__tqx",
    "name": "รอก KF5",
    "code": "",
@@ -3161,18 +3104,18 @@
    ]
   },
   {
-   "id": "1WUVSIo2UHAI_VKJtqnaoj-I_jY3i3hUc",
+   "id": "1b0YGRUIbot_Hx-4gmR1W9E3HYAriC70q",
    "name": "รอก RX",
    "code": "",
    "noname": false,
-   "file": "รอก RX 2.jpg",
+   "file": "รอก RX 3.jpg",
    "group": "รอก",
    "folder": "รอกสปินนิ่ง",
    "type": "รอกสปินนิ่ง",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-09-10",
+   "date": "2026-11-13",
    "options": [
     {
      "name": "RX LT2500",
@@ -3182,7 +3125,8 @@
      "name": "RX LT3000-C",
      "price": 620.0
     }
-   ]
+   ],
+   "note": "ราคาส่งต่อหน่วย แยกตามรุ่น"
   },
   {
    "id": "1y4uAkwEQUR-pnRXwTc2jhwg7zPhqCl4v",
@@ -3759,6 +3703,22 @@
    "note": "เหลือแต่หมุนขวา"
   },
   {
+   "id": "1cjc3SHJI7xA6Ss4inFtg5g3xyUe5fnXZ",
+   "name": "รอกหยดน้ำ PROTON TD5",
+   "code": "",
+   "noname": false,
+   "file": "รอกหยดน้ำ PROTON TD5.jpg",
+   "group": "รอก",
+   "folder": "รอกหยดน้ำ",
+   "type": "รอกหยดน้ำทั่วไป",
+   "sub": "",
+   "new": false,
+   "open": false,
+   "date": "2026-11-11",
+   "price": 400.0,
+   "note": "อัตราทด 7.0:1 ก้างลังเบรค 4 ลูก ลูกปืน 5+1 ระบบหน่วง 2 ระบบ"
+  },
+  {
    "id": "1hAlrOyQ-AZcB2u1yAUA9pLV04ZOcooEa",
    "name": "รอกหยดน้ำ S24",
    "code": "",
@@ -3819,6 +3779,37 @@
    "open": false,
    "date": "2026-03-02",
    "price": 210.0
+  },
+  {
+   "id": "1mGX7qqGuuR37VQKE8Yowaf3vdS8oX3oo",
+   "name": "Daiwa STEEZ ALL TW 1000HL 1000XH",
+   "code": "",
+   "noname": false,
+   "file": "Daiwa STEEZ ALL TW 1000HL 1000XH.jpg",
+   "group": "รอก",
+   "folder": "รอกหยดน้ำ",
+   "type": "รอกหยดน้ำไดว่า",
+   "sub": "",
+   "new": false,
+   "open": false,
+   "date": "2026-11-13",
+   "price": 13780.0,
+   "note": "มี 2 รุ่น 1000HL และ 1000XH ราคาส่งเท่ากัน 13780 บาท"
+  },
+  {
+   "id": "1NQSz1FVy_03i-QQjmR487p25utPRCg6H",
+   "name": "รอกหยดน้ำ DAIWA PT100H II และ PT100H II L มี",
+   "code": "",
+   "noname": false,
+   "file": "รอกหยดน้ำ DAIWA PT100H II และ PT100H II L มีราคาส่ง.jpg",
+   "group": "รอก",
+   "folder": "รอกหยดน้ำ",
+   "type": "รอกหยดน้ำไดว่า",
+   "sub": "",
+   "new": false,
+   "open": false,
+   "date": "2026-11-14",
+   "price": 2340.0
   },
   {
    "id": "1ra7g-GNAP-3nKXfyacVIerMLb1oA81rD",
@@ -4927,20 +4918,20 @@
    "retail": 30.0
   },
   {
-   "id": "1NJHEwX3G6dxSJmNP2qLn5M0pgPrOxpLt",
-   "name": "LIAirgear Thunder9",
+   "id": "1g02fttHV_h6xSQf2Bj417dkWHzjk9Ol_",
+   "name": "LIAirgear Thunder10",
    "code": "",
    "noname": false,
-   "file": "LIAirgear Thunder9.jpg.png",
+   "file": "LIAirgear Thunder10.jpg",
    "group": "สายตกปลา",
    "folder": "สายเอ็น",
    "type": "สายเอ็น",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2025-08-29",
+   "date": "2026-10-20",
    "price": 80.0,
-   "note": "ขายยกแพ็ค 6 ม้วนต่อขนาดต่อสี",
+   "note": "ราคาส่ง 80 บาท ขายยกกล่อง 6 ม้วน/เบอร์ (ขั้นต่ำ); ราคาปลีกขั้นต่ำ 130 บาท; สีเหลือง มีขนาด 20,25,30,40,50 lb; สีเขียว มีขนาด 10,25,30,40 lb; ขายยกกล่อง 6 ม้วนต้องขนาดเดียวกัน",
    "retail": 130.0
   },
   {
@@ -5063,20 +5054,20 @@
    "note": "ขายยกกล่อง 10 ม้วนต่อขนาด"
   },
   {
-   "id": "1xlasQrpDRTjqm7YI5dptbbmNQU7Rwl1i",
-   "name": "LITHAIFIN5",
+   "id": "1JINEqzrJ4hDVyPydaGktbIqr7dgdiY6j",
+   "name": "LITHAIFIN6",
    "code": "",
    "noname": false,
-   "file": "LITHAIFIN5.jpg",
+   "file": "LITHAIFIN6.jpg",
    "group": "สายตกปลา",
    "folder": "สายเอ็น",
    "type": "สายเอ็น",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-09-19",
+   "date": "2026-10-20",
    "price": 195.0,
-   "note": "ขายยกกล่อง 10 ม้วนต่อขนาด",
+   "note": "ราคาส่งม้วนละ 195 บาท ขายยกกล่อง 6 ม้วนต่อกล่อง มีขนาด 6,8,10,12,15,20,30,40,50 lb",
    "retail": 240.0
   },
   {
@@ -5146,6 +5137,40 @@
    "retail": 100.0
   },
   {
+   "id": "1UrI_iegNznOrYLr0gHOEi8Odq_0o-s2X",
+   "name": "LUBigfrog BigFive",
+   "code": "",
+   "noname": false,
+   "file": "LUBigfrog BigFive.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-12-06",
+   "price": 70.0,
+   "note": "มี 6 สี/รุ่น BF-01 ถึง BF-06 ราคาเดียวกัน",
+   "retail": 100.0
+  },
+  {
+   "id": "1hK2mSHjS9iQUzmFXJFfoBs4m9Pfp-zQV",
+   "name": "LUBigfrogBIGFOUR",
+   "code": "",
+   "noname": false,
+   "file": "LUBigfrogBIGFOUR.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-11-15",
+   "price": 75.0,
+   "note": "ราคาส่ง 75 / ราคาหน้าร้าน 110; แถมตะขอ FREE; มี 2 ขนาด SIZE 7 CM WEIGHT 9 G HOOK 3/0 และ SIZE 3.8 CM WEIGHT 8 G HOOK 1/0 OPT; สี BF-01~BF-06",
+   "retail": 110.0
+  },
+  {
    "id": "1cTzYbKWu9DfsyTmzrkibuz-ilMhmNaVu",
    "name": "lucnxvortex",
    "code": "",
@@ -5160,6 +5185,55 @@
    "date": "2026-09-30",
    "note": "สี: GREEN VT1, SKYBLUE VT2, ORANGE VT3, BLACKPINK VT4, GRAY VT5; HOOK 1/0, SIZE 3.7 CM, WEIGHT 8 G",
    "retail": 100.0
+  },
+  {
+   "id": "191dpZyJzh91ouogwsvQMRjFQZrdWyR4g",
+   "name": "LUHUNTER - KZ",
+   "code": "",
+   "noname": false,
+   "file": "LUHUNTER - KZ 2.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-12-06",
+   "note": "ราคาส่งขั้นบันไดตามจำนวน: 10 ตัวขึ้นไป ตัวละ 85, 50 ตัวขึ้นไป ตัวละ 80, 100 ตัวขึ้นไป ตัวละ 75; ขนาด 3.5 cm น้ำหนัก 9 g; มี 2 สี (Silver/Gold)"
+  },
+  {
+   "id": "1ncMNG0iwZbfTAP7mfzfiEHlesgK0VzVy",
+   "name": "lujack2026",
+   "code": "",
+   "noname": false,
+   "file": "lujack2026ส่ง.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-11-09",
+   "price": 65.0,
+   "note": "มีหลายสี (แดง ฟ้า ส้ม ดำ ทอง เขียว ชมพู) Limited ความยาว 3.3 ซม. น้ำหนัก 5.8 กรัม",
+   "retail": 85.0
+  },
+  {
+   "id": "1e0LVcYYSC_MgplmD3spVImTpkC3_VtAr",
+   "name": "LUJACKIE SONICBOOST",
+   "code": "",
+   "noname": false,
+   "file": "LUJACKIE SONICBOOST.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-10-28",
+   "price": 90.0,
+   "note": "มีหลายสี (BLACK, PURPLE, WHITE, BLUE, DARK BLUE) ราคาเดียวกัน",
+   "retail": 125.0
   },
   {
    "id": "1jdtW96-dv24QLlaanjN9B8BT6mv2T8do",
@@ -5179,6 +5253,57 @@
    "retail": 120.0
   },
   {
+   "id": "1fAvnjzETXU7vcnpco3wVU969VYIOnrhG",
+   "name": "luppkTANKO",
+   "code": "",
+   "noname": false,
+   "file": "luppkTANKOส่ง.png",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-11-17",
+   "price": 85.0,
+   "note": "Size 3.8 cm, Weight 8 g, Hook OPT 1/0; มี 5 สี (#01 แดงเหลือง, #02 แดงน้ำเงิน, #03 ฟ้าเขียว, #04 เขียวเหลือง, #05 ส้มฟ้า) ราคาเดียวกัน",
+   "retail": 120.0
+  },
+  {
+   "id": "1UgttKPRMF1vCDgXnJOTNetvUUEl2B2Rb",
+   "name": "luprimspiral",
+   "code": "",
+   "noname": false,
+   "file": "luprimspiralส่ง.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-12-06",
+   "price": 45.0,
+   "note": "ราคาส่งของละ 45 บาท; 100 ซองขึ้นไป ซองละ 40 บาท; ขนาด 6.0 ซม. น้ำหนัก 3.0 กรัม ใช้กับ Worm Hook 2/0",
+   "retail": 60.0
+  },
+  {
+   "id": "1DUj2K8wEPCQGt1-IUkwF9RiAIQz2xJvX",
+   "name": "luprimtwin",
+   "code": "",
+   "noname": false,
+   "file": "luprimtwinส่ง.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-12-06",
+   "price": 45.0,
+   "note": "100 ซองขึ้นไป ชิ้นละ 40 บาท",
+   "retail": 60.0
+  },
+  {
    "id": "122isz0J8cYXERDtxMnPiTEUiqEvtoRd4",
    "name": "lusaionกิวเต้",
    "code": "",
@@ -5193,6 +5318,40 @@
    "date": "2026-10-23",
    "price": 100.0,
    "note": "น้ำหนัก 7 กรัม, เบ็ด 1/0, ขนาด 4 ซม.",
+   "retail": 125.0
+  },
+  {
+   "id": "1PTLmhLoakjt_dNoRXYWxILl8jF_6r5RC",
+   "name": "LUTOVACNA",
+   "code": "",
+   "noname": false,
+   "file": "LUTOVACNA.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-11-08",
+   "price": 85.0,
+   "note": "ขนาด 3.7CM น้ำหนัก 8G เบอร์ 1/0",
+   "retail": 125.0
+  },
+  {
+   "id": "18pFGQBdbx85OluxoJOdrXXHpyPxBsF9W",
+   "name": "LUUSA - ARLONG",
+   "code": "",
+   "noname": false,
+   "file": "LUUSA - ARLONG.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-11-08",
+   "price": 90.0,
+   "note": "SIZE 3.5 CM, WEIGHT 7.5G, HOOK 1 OPT; มีสี/รุ่น A01-A07 ราคาเดียวกัน",
    "retail": 125.0
   },
   {
@@ -5228,6 +5387,23 @@
    "price": 110.0,
    "note": "มี 8 สี (1 Purple, 2 Blue, 3 Yellow, 4 Green, 5 Purple Green, 6 Red Blue, 7 Pink, 8 Orange) ราคาเดียวกัน; ราคาส่ง 110 บาท (ส่งมาที่), ราคาหน้าร้าน 140 บาท",
    "retail": 140.0
+  },
+  {
+   "id": "1pA3Re13Or5D4-2kCR5V0uGFiaBW_vr_1",
+   "name": "สuprimjohnny",
+   "code": "",
+   "noname": false,
+   "file": "สuprimjohnnyส่ง.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "กบยางเข้าใหม่",
+   "type": "กบยางเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-12-06",
+   "price": 85.0,
+   "note": "50 ตัวขึ้นไป ลดเหลือ 80",
+   "retail": 125.0
   },
   {
    "id": "1orm8dUuPmAGUhPf2ZxBTdu9JJVKTABeC",
@@ -6252,6 +6428,23 @@
    "note": "ขนาด 18 กรัม ราคาส่งตัวละ 32 บาท"
   },
   {
+   "id": "1l6U67NJIVFUrc9AQMQa4ZraMSOnUOpNK",
+   "name": "LUXTRAชยานันท์",
+   "code": "",
+   "noname": false,
+   "file": "LUXTRAชยานันท์.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "กระดี่",
+   "sub": "",
+   "new": false,
+   "open": false,
+   "date": "2026-11-06",
+   "price": 65.0,
+   "note": "ยาว 7 cm / น้ำหนักสินค้า 27 g / hook#4 / มี 9 สี (01-09) ราคาเดียวกัน",
+   "retail": 120.0
+  },
+  {
    "id": "1pNVB378ydV7Q2KIfSlutdRB0KDFLP7sS",
    "name": "ThaiStreet กระดี่สมิง",
    "code": "",
@@ -6813,22 +7006,6 @@
    "price": 90.0,
    "note": "ราคาต่อซอง (5 ตัว) / 60 ซองขึ้นไป 85",
    "retail": 125.0
-  },
-  {
-   "id": "1CEh4meWf34GCdqxic-zc3q4DQF0tUvfM",
-   "name": "BPO GhostVIB55",
-   "code": "",
-   "noname": false,
-   "file": "BPO GhostVIB55.jpg",
-   "group": "เหยื่อปลอม",
-   "folder": "เหยื่อปลอม",
-   "type": "ปลายาง",
-   "sub": "",
-   "new": false,
-   "open": false,
-   "date": "2025-07-25",
-   "price": 70.0,
-   "note": "ราคาต่อกล่อง (2 ตัว)"
   },
   {
    "id": "1V10uhvE7c1qE9kXe7Dq7TM1uMji0JFN1",
@@ -7679,6 +7856,40 @@
    "retail": 100.0
   },
   {
+   "id": "1gaX3_EQa-PX5SS1iVeXi7snzWmGRQ_-m",
+   "name": "LUBigfrogBIGFIVE",
+   "code": "",
+   "noname": false,
+   "file": "LUBigfrogBIGFIVE.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางBIGFROG",
+   "new": false,
+   "open": false,
+   "date": "2026-11-24",
+   "price": 70.0,
+   "note": "มี 6 สี/ลาย (BF-01 ถึง BF-06) ราคาเดียวกัน ราคาส่ง 70 บาท ราคาหน้าร้าน 100 บาท",
+   "retail": 100.0
+  },
+  {
+   "id": "1ZxVV3ZBSNUsCSRt5XuW3aFOhOrd521pa",
+   "name": "LUBigfrogBIGFOUR",
+   "code": "",
+   "noname": false,
+   "file": "LUBigfrogBIGFOUR.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางBIGFROG",
+   "new": false,
+   "open": false,
+   "date": "2026-11-15",
+   "price": 75.0,
+   "note": "ราคาส่ง 75 ต่อชิ้น, ราคาขาย/PRICE 110; แถมตะขอ FREE; มี 2 ขนาด SIZE 7 CM น้ำหนัก 9 G ตะขอ 3/0 และ SIZE 3.8 CM น้ำหนัก 8 G ตะขอ 1/0 OPT; สี BF-01~BF-06",
+   "retail": 110.0
+  },
+  {
    "id": "1-vOuCWILO_KGs3ah9AvLOliQUuavrlVf",
    "name": "LUBigHAKI1",
    "code": "",
@@ -7880,6 +8091,57 @@
    "retail": 125.0
   },
   {
+   "id": "1ruqy87KHKvVHyMfrFkvyKnwhnEW8NUsW",
+   "name": "LUPPK TERRA",
+   "code": "",
+   "noname": false,
+   "file": "LUPPK TERRA.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางPPK",
+   "new": false,
+   "open": false,
+   "date": "2025-10-29",
+   "price": 75.0,
+   "note": "ราคาส่งตลับ 75 บาท / ปลีก 100 บาท; มี 5 สี (C-1 ถึง C-5) ราคาเดียวกัน",
+   "retail": 100.0
+  },
+  {
+   "id": "1QEgrUBNlc38Ja5GwSjeMrtJ3LCqVCVna",
+   "name": "luppkTANKO",
+   "code": "",
+   "noname": false,
+   "file": "luppkTANKOส่ง.png",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางPPK",
+   "new": false,
+   "open": false,
+   "date": "2026-11-17",
+   "price": 85.0,
+   "note": "Size 3.8 cm, Weight 8 g, Hook OPT 1/0; มี 5 สี (#01 แดงเหลือง, #02 แดงน้ำเงิน, #03 ฟ้าเขียว, #04 เขียวเหลือง, #05 ส้มฟ้า) ราคาเดียวกัน",
+   "retail": 120.0
+  },
+  {
+   "id": "19OK0UYwR6gkMel1jH9jD-z3IjIMFAM9p",
+   "name": "LUPRIIMJOHNNY",
+   "code": "",
+   "noname": false,
+   "file": "LUPRIIMJOHNNY.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางPRIM",
+   "new": false,
+   "open": false,
+   "date": "2026-11-24",
+   "price": 85.0,
+   "note": "50 ตัวขึ้นไป ลดเหลือ 80",
+   "retail": 125.0
+  },
+  {
    "id": "1Zj46w9RM7mP8PN6nWcr30V_M22F8zR1o",
    "name": "LUSAGETEEMจอมขมังเวทย์2",
    "code": "",
@@ -7897,20 +8159,21 @@
    "retail": 125.0
   },
   {
-   "id": "10ctsc5OVBrxIebDIRjZrILhohVmVDm05",
-   "name": "en-DgOUBo4Y3gVLZ Rnnx06cUVUw4lJquWTX32Mu66NEXVX01RjEMIp4OtIPqlhf1VySAFzxDh5L4f1nghYpf6t1HjwgBy6r9fsrP 4HQmqgJfhX1D8fCIOFMO6 dlQb-Y6RmCFYWj9R9NUu3GhWkQ==",
+   "id": "1M1LFbjynJf-AUUR2c69p4btgODfL-CvU",
+   "name": "lujebkof350",
    "code": "",
-   "noname": true,
-   "file": "en-DgOUBo4Y3gVLZ_Rnnx06cUVUw4lJquWTX32Mu66NEXVX01RjEMIp4OtIPqlhf1VySAFzxDh5L4f1nghYpf6t1HjwgBy6r9fsrP_4HQmqgJfhX1D8fCIOFMO6_dlQb-Y6RmCFYWj9R9NUu3GhWkQ==.jpg",
+   "noname": false,
+   "file": "lujebkof350ส่ง.jpg",
    "group": "เหยื่อปลอม",
    "folder": "เหยื่อปลอม",
    "type": "เหยื่อกบยาง",
    "sub": "กบยางSlot",
    "new": false,
    "open": false,
-   "date": "2026-07-29",
+   "date": "2026-11-09",
    "price": 85.0,
-   "note": "Limited Edition, ขนาด 4 cm. น้ำหนัก 7 g."
+   "note": "ขนาด 3.8 cm, น้ำหนัก 7.5 g, ตัวเบ็ด 1/0; มีหลายสี (ส้ม/แดง, ขาว/น้ำเงิน, เขียว/ฟ้า, เทา/ฟ้า, ม่วง/ฟ้า) ราคาเดียวกัน",
+   "retail": 120.0
   },
   {
    "id": "1uPfczSF4mZZnoOuf93hCnakK0R1QkbfJ",
@@ -7931,17 +8194,17 @@
   },
   {
    "id": "1nkK9qFT_Hrijan-l6KVP1XK2ivPoDRbW",
-   "name": "LUSLOT JEBKHORF350",
+   "name": "LUSLOT JEBKHORF350mini",
    "code": "",
    "noname": false,
-   "file": "LUSLOT JEBKHORF350.jpg",
+   "file": "LUSLOT JEBKHORF350mini.jpg",
    "group": "เหยื่อปลอม",
    "folder": "เหยื่อปลอม",
    "type": "เหยื่อกบยาง",
    "sub": "กบยางSlot",
    "new": false,
    "open": false,
-   "date": "2026-09-23",
+   "date": "2026-11-18",
    "price": 85.0,
    "note": "ขนาด 3.5 cm น้ำหนัก 6 g ตั้ดตัว NO.1 มีหลายสี (ไฟลุก/เพลิงแดง/กรีนไลท์/บลูสตรอม/ม่วงออลสตรา) ราคาเดียวกัน",
    "retail": 120.0
@@ -8115,6 +8378,23 @@
    "note": "100 ตัวขึ้นไป 90"
   },
   {
+   "id": "1_36OevK-otPRD1ERF0BdQX40aihATR15",
+   "name": "LUFHALANTVARI",
+   "code": "",
+   "noname": false,
+   "file": "LUFHALANTVARI.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางTSF",
+   "new": false,
+   "open": false,
+   "date": "2026-11-15",
+   "price": 95.0,
+   "note": "มีหลายสี (GRAY/RED/PURPLE/GREEN/BLACK) ราคาเดียวกัน",
+   "retail": 125.0
+  },
+  {
    "id": "1F2nhh9Wj1fDRMDAZ9zbCdZKZbLiwOQ1f",
    "name": "LUFHALUNTเมฆาJR",
    "code": "",
@@ -8232,6 +8512,23 @@
    "note": "ราคาต่อแพ็ค (3 ชิ้น) / 100 แพ็คขึ้นไป 50"
   },
   {
+   "id": "1La1hUDKC5nDfkiDhjQLyxn_ObtYWxzdI",
+   "name": "LUUSA - ARLONG",
+   "code": "",
+   "noname": false,
+   "file": "LUUSA - ARLONG.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางUSA",
+   "new": false,
+   "open": false,
+   "date": "2026-11-08",
+   "price": 90.0,
+   "note": "SIZE 3.5 CM, WEIGHT 7.5G, HOOK 1 OPT; มีสี/รุ่น A01-A07 ราคาเดียวกัน",
+   "retail": 125.0
+  },
+  {
    "id": "1XdEodrRDcn1nTJ0pcNhvz3_K1YHgZIP1",
    "name": "LUUSA - ROBOT",
    "code": "",
@@ -8246,6 +8543,23 @@
    "date": "2025-10-01",
    "price": 90.0,
    "note": "100 ตัวขึ้นไป 85",
+   "retail": 125.0
+  },
+  {
+   "id": "1zPfbyXNkGra09HVhOq7mLnRWRqrU08mI",
+   "name": "LUUSAARLONG",
+   "code": "",
+   "noname": false,
+   "file": "LUUSAARLONG.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางUSA",
+   "new": false,
+   "open": false,
+   "date": "2026-11-04",
+   "price": 90.0,
+   "note": "SIZE 3.5 CM, WEIGHT 7.5G, HOOK 1 OPT; มีสี/รุ่น A01-A07 ราคาเดียวกัน",
    "retail": 125.0
   },
   {
@@ -8888,6 +9202,23 @@
    "retail": 110.0
   },
   {
+   "id": "1nY2Ez3_scOPM2yFWnjspeS_fd_Xid-qO",
+   "name": "LUTOVECNA",
+   "code": "",
+   "noname": false,
+   "file": "LUTOVECNA.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางน้าโต้",
+   "new": false,
+   "open": false,
+   "date": "2026-11-05",
+   "price": 85.0,
+   "note": "ขนาด 3.7CM น้ำหนัก 8G เบอร์ 1/0",
+   "retail": 125.0
+  },
+  {
    "id": "1hOviIocRhTYLwg9fooXSfPyk2BPqQVgj",
    "name": "LUTOVHAGAR",
    "code": "",
@@ -9243,6 +9574,40 @@
    "retail": 120.0
   },
   {
+   "id": "1C3K-xFvmGZhGc2LENVtKiSC1c9LPcL2J",
+   "name": "LUBUTSABAG-DRAGON",
+   "code": "",
+   "noname": false,
+   "file": "LUBUTSABAG-DRAGON.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางบุษบา",
+   "new": false,
+   "open": false,
+   "date": "2026-12-03",
+   "price": 80.0,
+   "note": "Size 3 cm, Weight 5.8 g, Bkk #2",
+   "retail": 120.0
+  },
+  {
+   "id": "1hMVrUN8wc6u8LHXd_EQ_UZMwGqNE7WkH",
+   "name": "LUBUTSABAGUN-X",
+   "code": "",
+   "noname": false,
+   "file": "LUBUTSABAGUN-X.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางบุษบา",
+   "new": false,
+   "open": false,
+   "date": "2026-12-03",
+   "price": 80.0,
+   "note": "ขนาด 4 cm น้ำหนัก 7.5 g HOOK OPT 1/0",
+   "retail": 120.0
+  },
+  {
    "id": "1RsYf0jiYYAdWhVF24qsQIYbaDyBUvp6J",
    "name": "LUBUTSABAสายขิง",
    "code": "",
@@ -9257,23 +9622,6 @@
    "date": "2025-12-23",
    "price": 80.0,
    "note": "ขนาด 3.5cm น้ำหนัก 6.5g",
-   "retail": 120.0
-  },
-  {
-   "id": "1FlTP3vyasmx44jeU_53toku9hLQtZdf8",
-   "name": "lupon",
-   "code": "",
-   "noname": false,
-   "file": "luponส่ง.jpg",
-   "group": "เหยื่อปลอม",
-   "folder": "เหยื่อปลอม",
-   "type": "เหยื่อกบยาง",
-   "sub": "กบยางพลลัวร์",
-   "new": false,
-   "open": false,
-   "date": "2026-02-18",
-   "price": 85.0,
-   "note": "100 ตัวขึ้นไป 80",
    "retail": 120.0
   },
   {
@@ -9446,6 +9794,23 @@
    "retail": 55.0
   },
   {
+   "id": "1aS3nr_pHATBOKK2ho-tCP8ia-MX9S8XA",
+   "name": "LUPONT-BONE",
+   "code": "",
+   "noname": false,
+   "file": "LUPONT-BONE.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางพลลัวร์",
+   "new": false,
+   "open": false,
+   "date": "2026-11-19",
+   "price": 85.0,
+   "note": "ขนาด 3.6 เซน น้ำหนัก 6.5 กรัม ตัวเบ็ดเบอร์หนึ่ง มี 8 สี (T1-T8) ราคาเดียวกัน",
+   "retail": 120.0
+  },
+  {
    "id": "1L__OJowcULbISg9Bdnl6jyX5uidHSWvl",
    "name": "luponthuder",
    "code": "",
@@ -9494,6 +9859,23 @@
    "date": "2023-12-07",
    "price": 80.0,
    "note": "เบ็ด 1/0, น้ำหนัก 7 กรัม, ขนาด 3.6 เซนติเมตร; มี 6 สี (Green/Orange/Gold/Red/Ping/Blue) ราคาเดียวกัน",
+   "retail": 120.0
+  },
+  {
+   "id": "1FlTP3vyasmx44jeU_53toku9hLQtZdf8",
+   "name": "luponส่ง RINO",
+   "code": "",
+   "noname": false,
+   "file": "luponส่ง RINO.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางพลลัวร์",
+   "new": false,
+   "open": false,
+   "date": "2026-11-18",
+   "price": 85.0,
+   "note": "100 ตัวขึ้นไป 80",
    "retail": 120.0
   },
   {
@@ -9711,6 +10093,23 @@
    "retail": 125.0
   },
   {
+   "id": "13qW0qd6J6sE0_yoSsdXB2D_UcK8THjar",
+   "name": "LUARMANDO - ทวินกิ้งก่าเก่า",
+   "code": "",
+   "noname": false,
+   "file": "LUARMANDO - ทวินกิ้งก่าเก่า.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางอาร์มันโด้",
+   "new": false,
+   "open": false,
+   "date": "2026-11-11",
+   "price": 130.0,
+   "note": "ราคาส่ง 130 บาท; ซื้อ 100 แพ็คขึ้นไป ส่ง 120 บาท; ราคาปลีก 160 บาท",
+   "retail": 160.0
+  },
+  {
    "id": "1ZspIUbItgm8V52wVe-czCrmakJU0O6Di",
    "name": "luarmandocopter1",
    "code": "",
@@ -9745,6 +10144,23 @@
    "retail": 170.0
   },
   {
+   "id": "1hAUc1bfeI4QDO4_glF3WLvv5Qcr-QI7h",
+   "name": "LUARMANDOมะแรงมันส์",
+   "code": "",
+   "noname": false,
+   "file": "LUARMANDOมะแรงมันส์.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางอาร์มันโด้",
+   "new": false,
+   "open": false,
+   "date": "2026-11-26",
+   "price": 110.0,
+   "note": "ขนาด 3.3 cm / น้ำหนัก 7 g; มี 6 สี (MR-1 ม่วง, MR-2 ฟ้า, MR-3 ส้ม, MR-4 แดง, MR-5 ชมพู, MR-6 เขียว); ใช้ ARO",
+   "retail": 140.0
+  },
+  {
    "id": "1-kZlpkRWNfUF5a2AJcwGwJYaHU0RBv2K",
    "name": "lumangforze",
    "code": "",
@@ -9760,31 +10176,6 @@
    "price": 110.0,
    "note": "มี 5 สี/รุ่น: F-1 แดง, F-2 ส้ม, F-3 เขียว, F-4 ชมพู, F-5 ม่วง (ราคาเดียวกัน) วัสดุทองแดง ใบมีด 8 มม. ยาว 3.4 cm เบอร์ ARD ทำในไทย",
    "retail": 140.0
-  },
-  {
-   "id": "1ktgRg4d6HSTPLarwpq9Ne8ZX_fAGjNm3",
-   "name": "lutwin",
-   "code": "",
-   "noname": false,
-   "file": "lutwinส่ง.jpg",
-   "group": "เหยื่อปลอม",
-   "folder": "เหยื่อปลอม",
-   "type": "เหยื่อกบยาง",
-   "sub": "กบยางอาร์มันโด้",
-   "new": false,
-   "open": false,
-   "date": "2026-01-25",
-   "options": [
-    {
-     "name": "กิ้งก่าคลาสสิค",
-     "price": 130.0
-    },
-    {
-     "name": "นิวกิ้งก่า",
-     "price": 140.0
-    }
-   ],
-   "note": "ราคาส่งต่อแพ็ก แยกตามรุ่น"
   },
   {
    "id": "1exgCcqB8-QK7JNzZ2aYvd3OS0byWzrc3",
@@ -10053,6 +10444,23 @@
    "date": "2026-06-18",
    "price": 55.0,
    "note": "ราคาต่อแพ็ค (3 ชิ้น) 20 แพ็คขึ้นไป / 50 แพ็คขึ้นไป 53 / 100 แพ็คขึ้นไป 48"
+  },
+  {
+   "id": "1t-bxtroA5Ky9bMOFqSenIk6Ij5BtzE8n",
+   "name": "LUHUNTERKZ",
+   "code": "",
+   "noname": false,
+   "file": "LUHUNTERKZ.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางฮันเตอร์",
+   "new": false,
+   "open": false,
+   "date": "2026-11-24",
+   "price": 85.0,
+   "note": "ราคาส่งขั้นบันไดตามจำนวน: 10 ตัวขึ้นไป ตัวละ 85, 50 ตัวขึ้นไป ตัวละ 80, 100 ตัวขึ้นไป ตัวละ 75; สินค้า NEW PRODUCT",
+   "retail": 125.0
   },
   {
    "id": "1HBdTzSoYwATGJuuXGV_JZ_MqL_uRbODL",
@@ -10460,6 +10868,23 @@
    "price": 85.0,
    "note": "ราคาส่งตัวละ 85 บาท / 500 ตัวขึ้นไปตัวละ 83 บาท; มี 6 สี (เขียว เหลือง ส้ม แดง ขาว ดำ); เงื่อนไขส่งฟรีโปร",
    "retail": 115.0
+  },
+  {
+   "id": "1y5sAra3z8Fb_nTZX2vX_HH9kOc9RP_tb",
+   "name": "lujack2027",
+   "code": "",
+   "noname": false,
+   "file": "lujack2027ส่ง.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อกบยาง",
+   "sub": "กบยางแจ๊คแป๊ปโฮ",
+   "new": false,
+   "open": false,
+   "date": "2026-11-11",
+   "price": 65.0,
+   "note": "มีหลายสี (แดง ฟ้า ส้ม ดำ ทอง เขียว ชมพู) Limited ความยาว 3.3 ซม. น้ำหนัก 5.8 กรัม",
+   "retail": 85.0
   },
   {
    "id": "16Uuk4lkkKOnJ_1re3BZLHxuhZlyYhKWo",
@@ -11845,6 +12270,23 @@
    "note": "ราคาต่อแพ็ค (7 ตัว)"
   },
   {
+   "id": "175rK_KS-InGHfEBUwG0v18dQssUoSk6L",
+   "name": "LUJUMYELLY",
+   "code": "",
+   "noname": false,
+   "file": "LUJUMYELLY.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อยางฉีด",
+   "sub": "",
+   "new": false,
+   "open": false,
+   "date": "2026-11-14",
+   "price": 55.0,
+   "note": "SIZE 2.5\" | WEIGHT 6G | HOOK 2/0",
+   "retail": 75.0
+  },
+  {
    "id": "1kFdSOzo4D4PChmj8Ye0XMt64W95lWedi",
    "name": "lukaeairline",
    "code": "",
@@ -11930,23 +12372,6 @@
    "retail": 45.0
   },
   {
-   "id": "1-dx8Y5RFzqrYBgpUsTZSsZ74T13mAQHa",
-   "name": "luponsr2",
-   "code": "",
-   "noname": false,
-   "file": "luponsr2.jpg",
-   "group": "เหยื่อปลอม",
-   "folder": "เหยื่อปลอม",
-   "type": "เหยื่อยางฉีด",
-   "sub": "",
-   "new": false,
-   "open": false,
-   "date": "2024-10-31",
-   "price": 40.0,
-   "note": "แพ็คละ 3 ตัว คละสี",
-   "retail": 55.0
-  },
-  {
    "id": "1RCwXD7_HiIN0HTo68u4-HXv13PzGhjhL",
    "name": "luponsrx",
    "code": "",
@@ -11962,6 +12387,40 @@
    "price": 75.0,
    "note": "ตัวละ 75 บาท (ส่ง) / ราคาหน้าร้าน 100 บาท; น้ำหนัก 16 กรัม; มีสี Purple/Red/White/Orange/Green/Blue/Black; มีขนาดตัวใหญ่ 6/0 และขนาด 4/0",
    "retail": 100.0
+  },
+  {
+   "id": "1BAzhjO55HlncBdSHrA_NipRvVG4abM8r",
+   "name": "LUPRIIMSPIRALGRUB",
+   "code": "",
+   "noname": false,
+   "file": "LUPRIIMSPIRALGRUB.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อยางฉีด",
+   "sub": "",
+   "new": false,
+   "open": false,
+   "date": "2026-11-24",
+   "price": 45.0,
+   "note": "100 ซองขึ้นไป ซองละ 40 บาท; ขนาด 6.0 CM น้ำหนัก 3.0 G ใช้กับ Worm Hook 2/0",
+   "retail": 60.0
+  },
+  {
+   "id": "1_-XwEe2eH3ktO6nvgZBU427jPryoxaJ9",
+   "name": "LUPRIIMTWINTAIL",
+   "code": "",
+   "noname": false,
+   "file": "LUPRIIMTWINTAIL.jpg",
+   "group": "เหยื่อปลอม",
+   "folder": "เหยื่อปลอม",
+   "type": "เหยื่อยางฉีด",
+   "sub": "",
+   "new": false,
+   "open": false,
+   "date": "2026-11-24",
+   "price": 45.0,
+   "note": "100 ชิ้นขึ้นไป ชิ้นละ 40 บาท; ขนาด 6.5 ซม. น้ำหนัก 3.0 กรัม",
+   "retail": 60.0
   },
   {
    "id": "1wgUgG1l3Sx5hRKfHjU0a74JapNqDjrBI",
@@ -12111,36 +12570,36 @@
    "retail": 80.0
   },
   {
-   "id": "17xyQ_ysH69m_PlMVjpFQREPTt2tE5YCF",
-   "name": "LURIPROY Boom4",
+   "id": "1bAWrvGmrR2P7V5NvS2RkeiOhoSZiTAjg",
+   "name": "LURIPROY Boom5",
    "code": "",
    "noname": false,
-   "file": "LURIPROY Boom4.jpg",
+   "file": "LURIPROY Boom5.jpg",
    "group": "เหยื่อปลอม",
    "folder": "เหยื่อปลอม",
    "type": "เหยื่อยางฉีด",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-07-22",
+   "date": "2026-11-16",
    "price": 45.0,
-   "note": "ขนาด 2.8 นิ้ว มีหลายสี (RR5, RR6, RR7, RR8, RR11, RR17, RR21) ราคาส่งเท่ากันทุกสี"
+   "note": "ราคาส่ง 45 บาท ต่อซอง (บรรจุ 3 ตัว/ซอง) ขนาด 2.8 นิ้ว มีหลายสี/รุ่น (RR5, RR6, RR7, RR8, RR15, RR17, RR20, RR21) ราคาเดียวกัน"
   },
   {
-   "id": "1amikgK-L2eIF2op9X53X-NtP-qK88-t3",
-   "name": "LURIPROY Flasher4",
+   "id": "1YsAC1EjKGkfiqEU7KJZHueikrH6gEwtq",
+   "name": "LURIPROY Flasher5",
    "code": "",
    "noname": false,
-   "file": "LURIPROY Flasher4.jpg",
+   "file": "LURIPROY Flasher5.jpg",
    "group": "เหยื่อปลอม",
    "folder": "เหยื่อปลอม",
    "type": "เหยื่อยางฉีด",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-07-22",
+   "date": "2026-11-16",
    "price": 45.0,
-   "note": "ราคาส่ง 45 บาท มีหลายสี (RR5 Chartreuse, RR6 Blue Junebug, RR7 Black Silver Flake, RR15 Carolina Crawdad, RR17 Fire Tiger, RR20 Grape Jelly, RR21 Frog Blood) ราคาเดียวกัน"
+   "note": "ราคาส่ง 45 บาท ต่อชิ้น ขนาด 2.8 นิ้ว มีหลายสี (RR5 Chartreuse, RR6 Blue Junebug, RR7 Black Silver Flake, RR15 Carolina Crawdad, RR17 Fire Tiger, RR20 Grape Jelly, RR21 Frog Blood) ราคาเดียวกันทุกสี"
   },
   {
    "id": "1c4ngef914hFtrBr8Et90ijApVHb-wCc9",
@@ -13909,23 +14368,6 @@
    "retail": 25.0
   },
   {
-   "id": "1IeviDNBVuUuln4sNeurHWbly3wdLfj-q",
-   "name": "HAIRGEAR เบ็ดตตกกุ้ง",
-   "code": "",
-   "noname": false,
-   "file": "HAIRGEAR เบ็ดตตกกุ้ง.jpg",
-   "group": "ตัวเบ็ด/ปลายสาย",
-   "folder": "ตัวเบ็ด",
-   "type": "ตัวเบ็ดทั่วไป",
-   "sub": "",
-   "new": false,
-   "open": false,
-   "date": "2026-08-02",
-   "price": 30.0,
-   "note": "ราคาต่อซอง (20 ตัว) / กล่องละ 20 ซอง",
-   "retail": 50.0
-  },
-  {
    "id": "1b9guRWI7_OlhdfXq_QTCl7qNXRIGYJ2k",
    "name": "HAirgearCHINU7",
    "code": "",
@@ -14244,6 +14686,22 @@
    "retail": 45.0
   },
   {
+   "id": "18-E6QtILb9uNmyvjBlrwztZ6kKkgraR7",
+   "name": "hkaiตกกุ้ง",
+   "code": "",
+   "noname": false,
+   "file": "hkaiตกกุ้งส่ง.jpg",
+   "group": "ตัวเบ็ด/ปลายสาย",
+   "folder": "ตัวเบ็ด",
+   "type": "ตัวเบ็ดทั่วไป",
+   "sub": "",
+   "new": false,
+   "open": false,
+   "date": "2026-11-09",
+   "price": 20.0,
+   "note": "ราคาส่งซองละ 20 บาท บรรจุ 20 ตัวต่อซอง มีขนาด 1,2,3,4,1/0"
+  },
+  {
    "id": "1nJs416-v2xuZjioHvITr6unOVNPEjdE-",
    "name": "hkbluestrom",
    "code": "",
@@ -14521,7 +14979,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 14.0,
    "note": "ขายยกแพ็ค 20 อัน คละเบอร์ 1,2,3 (เบอร์1 ยาว33.8cm/ไซส์ใหญ่6.2cm, เบอร์2 ยาว34.5cm/ไซส์กลาง6.5cm, เบอร์3 ยาว35cm/ไซส์เล็ก7cm)"
   },
@@ -14537,7 +14995,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ขายยกแพ็ค 20 อัน คัดเบอร์ 1,2,3 (เบอร์1 ขนาด 41.4 cm, เบอร์2 ขนาด 42 cm, เบอร์3 ขนาด 42 cm)"
   },
@@ -14553,7 +15011,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 13.0,
    "note": "ขายยกแพ็ค 50 อัน, มีเบอร์ 1, 2, ความยาว 44.5 cm"
   },
@@ -14569,7 +15027,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 18.0,
    "note": "อันละ 18 บาท ขายยกแพ็ค 50 อัน มีเบอร์ 1"
   },
@@ -14585,7 +15043,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 6.0,
    "note": "ขายยกแพ็ค 50 อัน, ในแพ็คมีเบอร์ 1, 2, 3 (ขนาด 4.5/5/5.5 cm), ความยาว 31.6 cm"
   },
@@ -14601,7 +15059,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 6.0,
    "note": "ความยาว 21.5cm คละ 1,2,3 ในแพ็ค ขายแพ็ค 50 อัน"
   },
@@ -14617,7 +15075,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "note": "ขนาด 38-45cm. ขายยกแพ็ค 30 อัน",
    "retail": 13.0
   },
@@ -14633,7 +15091,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 13.0,
    "note": "ราคาส่ง 13 บาท ครอบคลุมทุกรุ่น (F1691 ยาว35cm, F1692 ยาว35cm, F1693 ยาว33cm, F1694 ยาว42cm)"
   },
@@ -14649,7 +15107,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งกล่อง 15 บาท คละไซส์ทุกใบ ขายยกกล่อง 20 อัน"
   },
@@ -14665,7 +15123,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 11.0,
    "note": "ขายยกแพ็ค 10 อัน"
   },
@@ -14681,7 +15139,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "note": "ขนาด 12.6 cm, ขายยกแพ็ค 10 อัน, ไม่ระบุตัวเลขราคา"
   },
   {
@@ -14696,7 +15154,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 17.0,
    "note": "ขายยกแพ็ค 20 อัน"
   },
@@ -14712,7 +15170,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "มีเบอร์ 2 (44 cm) และเบอร์ 3 (44.5 cm) คลุกกันในแพ็ค ขายยกแพ็ค 50 อัน"
   },
@@ -14728,7 +15186,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งต่อกล่อง 15 บาท มีเบอร์ 1,2,3 แต่ละใบไม่เหมือนกัน ขายแยกกล่อง 20 อัน"
   },
@@ -14744,7 +15202,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 11.0,
    "note": "ราคาส่งกล่องละ 11 บาท มีเบอร์ 1,2,3 คละกันในแพ็ค ขายยกแพ็ค 20 อัน"
   },
@@ -14760,7 +15218,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งอันละ 15 บาท (ราคาต่อชิ้น)"
   },
@@ -14776,7 +15234,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งต่อกล่อง 15 บาท กล่องละ 8 ตัว (มีเบอร์ 1,2,3) ขายแยกแพ็ค 20 อัน"
   },
@@ -14792,7 +15250,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ขายยกแพ็ค 10 อัน"
   },
@@ -14808,7 +15266,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งกล่องละ 15 บาท (ขายยกแพ็ค 10 อัน)"
   },
@@ -14824,7 +15282,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งกล่อง 15 บาท ขายแยกแพ็ค 10 อัน"
   },
@@ -14840,7 +15298,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ขายยกแพ็ค 10 อัน"
   },
@@ -14856,7 +15314,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งชิ้นละ 15 บาท ขายนอกแพ็ค 10 อัน"
   },
@@ -14872,7 +15330,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งอันละ 15 บาท จำนวนแพ็ค 10 อัน"
   },
@@ -14888,7 +15346,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งต่อกล่อง (บรรจุ 10 อัน) ขายแยกแพ็ค 10 อัน ขนาด 8.7 cm"
   },
@@ -14904,7 +15362,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งกล่องละ 15 บาท ขายยกแพ็ค 10 อัน"
   },
@@ -14920,7 +15378,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ขายยกแพ็ค 10 อัน"
   },
@@ -14936,7 +15394,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 1.5,
    "note": "ราคาส่งกล่องละ 15 บาท (ขายยกกล่อง 10 อัน/กล่อง)"
   },
@@ -14952,7 +15410,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาส่งขั้นต่ำ 15 บาท ขายยกแพ็ค 10 อัน"
   },
@@ -14968,7 +15426,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 20.0,
    "note": "ราคาอันละ 20 บาท ขายยกแพ็ค 20 อัน คละเบอร์ 1,2,3 ในแพ็คแล้ว (เบอร์ 1=47cm, เบอร์ 2=48cm, เบอร์ 3=49.9cm)"
   },
@@ -14984,7 +15442,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "note": "ราคาอันละ 20 บาท ขายยกแพ็ค 20 อัน คละเบอร์ 1,2,3 ในแพ็ค (เบอร์1=38.4cm, เบอร์2=38.8cm, เบอร์3=39.6cm)",
    "retail": 20.0
   },
@@ -15000,7 +15458,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาชิ้นละ 15 บาท ขายยกแพ็ค 20 อัน มีเบอร์ 1 (48.5 cm) และเบอร์ 2 (49 cm) คละกันในแพ็คแล้ว"
   },
@@ -15016,7 +15474,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "price": 15.0,
    "note": "ราคาอันละ 15 บาท ขายยกแพ็ค 20 อัน มีเบอร์ 1,2,3,4 คละกันในแพ็คเดียว (ขนาด 38.7/39.3/39.9/40.3 cm)"
   },
@@ -15032,7 +15490,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "note": "ราคาต้นละ 20 บาท, ขายยกแพ็ค 20 อัน, ความยาว 47.8 cm",
    "retail": 20.0
   },
@@ -15048,7 +15506,7 @@
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-10-31",
+   "date": "2026-10-30",
    "note": "ราคาอันละ 15 บาท, ขายยกแพ็ค 20 อัน, ความยาว 42 cm",
    "retail": 15.0
   },
@@ -15198,94 +15656,97 @@
    "note": "ราคาต่อซอง (8 ตัว) / ขายยกแพ็ค 10 ซองต่อขนาด"
   },
   {
-   "id": "10P3V85YamGDm7tZtN480cqsapPBs3J74",
-   "name": "SWCลูกหมุนHispeed30012",
+   "id": "1WNQli_89rhMZveY_0Mm85-pYVXZyt-OW",
+   "name": "SWCลูกหมุนHispeed30013",
    "code": "",
    "noname": false,
-   "file": "SWCลูกหมุนHispeed30012.jpg",
+   "file": "SWCลูกหมุนHispeed30013.jpg",
    "group": "ตัวเบ็ด/ปลายสาย",
    "folder": "ลูกหมุนและกิ๊บ",
    "type": "ลูกหมุนและกิ๊บ",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-08-29",
+   "date": "2026-11-13",
    "price": 2.2,
-   "note": "ราคาต่อตัว / ถุงละ 200 ตัว",
-   "retail": 2.2
+   "note": "ขายยกถุง 200 ชิ้น/ถุง ราคาส่งตัวละ 2.20 บาท มีขนาด #2 #6 #8"
   },
   {
-   "id": "13h3dKTbhMcbvqSRmwR-4fU6LiQNQ8HNg",
-   "name": "SWCลูกหมุนถังกิ๊พ2",
+   "id": "1dUiW6z70GmLrDuVjm8Fl7IbBaFqWXH-T",
+   "name": "SWCลูกหมุนถังกิ๊พ3",
    "code": "",
    "noname": false,
-   "file": "SWCลูกหมุนถังกิ๊พ2.jpg",
+   "file": "SWCลูกหมุนถังกิ๊พ3.jpg",
    "group": "ตัวเบ็ด/ปลายสาย",
    "folder": "ลูกหมุนและกิ๊บ",
    "type": "ลูกหมุนและกิ๊บ",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-08-29",
+   "date": "2026-11-13",
    "price": 2.2,
-   "note": "ราคาต่อตัว / ขายยกถุง 200 ชิ้นต่อขนาด"
+   "note": "ขายยกถุง 200 ชิ้น/ถุง (200 ชิ้น/เบอร์) มีขนาด #6, #8"
   },
   {
-   "id": "1x1Fg0YaGn5JY31em-HXKDg_WzRF5XdJv",
-   "name": "SWCลูกหมุนถังลาย3",
+   "id": "1gZLrT-i6FWW_Mic6rbwq1714J7blAwuv",
+   "name": "SWCลูกหมุนถังลาย4",
    "code": "",
    "noname": false,
-   "file": "SWCลูกหมุนถังลาย3.jpg",
+   "file": "SWCลูกหมุนถังลาย4.jpg",
    "group": "ตัวเบ็ด/ปลายสาย",
    "folder": "ลูกหมุนและกิ๊บ",
    "type": "ลูกหมุนและกิ๊บ",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-08-29",
+   "date": "2026-11-13",
    "options": [
     {
-     "name": "3/0",
+     "name": "เบอร์ 3/0",
      "price": 1.5
     },
     {
-     "name": "2/0",
+     "name": "เบอร์ 2/0",
      "price": 1.25
     },
     {
-     "name": "1",
+     "name": "เบอร์ 1/0",
+     "price": 1.2
+    },
+    {
+     "name": "เบอร์ 1",
      "price": 1.0
     },
     {
-     "name": "2",
+     "name": "เบอร์ 2",
      "price": 0.9
     },
     {
-     "name": "4",
+     "name": "เบอร์ 4",
      "price": 0.6
     },
     {
-     "name": "6",
+     "name": "เบอร์ 6",
      "price": 0.5
     }
    ],
-   "note": "ราคาต่อตัว / ถุงละ 200 ชิ้นต่อเบอร์"
+   "note": "ถุงละ 200 ชิ้น/เบอร์"
   },
   {
-   "id": "10kNpysupecOafgNZvr9lL6GoCt9QM2Lr",
-   "name": "SWCลูกหมุนเกลียว3",
+   "id": "1zsO8RU0SBmOYkUWQUkN4c0tGsCuNZbZv",
+   "name": "SWCลูกหมุนเกลียว4",
    "code": "",
    "noname": false,
-   "file": "SWCลูกหมุนเกลียว3.jpg",
+   "file": "SWCลูกหมุนเกลียว4.jpg",
    "group": "ตัวเบ็ด/ปลายสาย",
    "folder": "ลูกหมุนและกิ๊บ",
    "type": "ลูกหมุนและกิ๊บ",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-08-29",
+   "date": "2026-11-13",
    "price": 0.4,
-   "note": "ราคาต่อตัว / ขายยกถุง 200 ตัวต่อขนาด"
+   "note": "ตัวละ 0.40 บาท เท่ากันทุกขนาด มีเบอร์ 4,6,7,10,12 ขายยกถุง 200 ตัวต่อขนาด"
   },
   {
    "id": "1FAEXoziCj8IlQb_qaZ9lYUq6khn7LWNi",
@@ -15367,18 +15828,18 @@
    "note": "ราคาต่อซอง (7 ตัว) / ขายยกแพ็ค 10 ซองต่อเบอร์"
   },
   {
-   "id": "11fMzjCkAA56FS3hg1WAnlLvbsSJanTFb",
+   "id": "1dTOQ1gIAHV1IET8kzEIwjvS1J8HpCigX",
    "name": "SWลูกหมุนกิ๊ฟ+ถัง2061",
    "code": "",
    "noname": false,
-   "file": "SWลูกหมุนกิ๊ฟ+ถัง2061_4 1.jpg",
+   "file": "SWลูกหมุนกิ๊ฟ+ถัง2061_4 2.jpg",
    "group": "ตัวเบ็ด/ปลายสาย",
    "folder": "ลูกหมุนและกิ๊บ",
    "type": "ลูกหมุนและกิ๊บ",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-08-29",
+   "date": "2026-11-13",
    "price": 2.5,
    "note": "ราคาต่อตัว / ขายยกถุง 200 ตัว"
   },
@@ -15426,32 +15887,6 @@
     }
    ],
    "note": "ราคาต่อลูก"
-  },
-  {
-   "id": "18bTOr9Yu1EI6jPeiaT5zHG-Aw8gfoRQj",
-   "name": "HJICNENGEN",
-   "code": "",
-   "noname": false,
-   "file": "HJICNENGEN.jpg",
-   "group": "ตัวเบ็ด/ปลายสาย",
-   "folder": "หัวจิ๊ก",
-   "type": "หัวจิ๊ก",
-   "sub": "",
-   "new": false,
-   "open": false,
-   "date": "2025-09-01",
-   "options": [
-    {
-     "name": "แบบแพ็คคู่ ไม่มีตัวเบ็ด",
-     "price": 50.0
-    },
-    {
-     "name": "แบบชุดสำเร็จ",
-     "price": 55.0
-    }
-   ],
-   "note": "มีขนาด 3.5, 5, 7 กรัม",
-   "retail": 75.0
   },
   {
    "id": "16ZWbEwnj8YFdXBnJzKFSYrmvrBBg-KZD",
@@ -15533,6 +15968,23 @@
    "date": "2026-09-07",
    "price": 12.0,
    "note": "ราคาส่งตัวละ 12 บาท ขายยกแพ็ค 10 ตัวต่อแผง มีขนาด 3.5, 5, 7, 10 กรัม"
+  },
+  {
+   "id": "1bBKtr8r9VBrEqnbq_1E6MSnv1UjI7FDo",
+   "name": "hjignewgen",
+   "code": "",
+   "noname": false,
+   "file": "hjignewgenส่ง.jpg",
+   "group": "ตัวเบ็ด/ปลายสาย",
+   "folder": "หัวจิ๊ก",
+   "type": "หัวจิ๊ก",
+   "sub": "",
+   "new": false,
+   "open": false,
+   "date": "2026-11-09",
+   "price": 55.0,
+   "note": "ราคาต่อชุด มีขนาด 3.5g, 5g, 7g",
+   "retail": 75.0
   },
   {
    "id": "1CTeE2MISU9rPxQR197OwC09lkxUVEyRX",
@@ -16389,78 +16841,65 @@
    "note": "ราคาต่อตัว / ห่อละ 500 ตัว"
   },
   {
-   "id": "1_7To4XkUW6xBsq0AxjiSVy6jDZJfEYzZ",
-   "name": "H6066 17 ครบ",
+   "id": "1pZ44bXZF2OxMVXAZtkayjY1TcZEY7IjE",
+   "name": "H6066 18",
    "code": "",
    "noname": false,
-   "file": "H6066 17 ครบ.jpg.png",
+   "file": "H6066 18.jpg",
    "group": "ตัวเบ็ด/ปลายสาย",
    "folder": "ตัวเบ็ด",
    "type": "เบ็ดสามทาง",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-06-12",
+   "date": "2026-11-11",
    "options": [
     {
-     "name": "5X #1/0",
+     "name": "เบอร์ 1/0 (5X)",
      "price": 13.0
     },
     {
-     "name": "4X #1",
+     "name": "เบอร์ 2 (4X)",
      "price": 9.0
     },
     {
-     "name": "4X #2",
+     "name": "เบอร์ 4 (4X)",
      "price": 9.0
     },
     {
-     "name": "4X #4",
-     "price": 9.0
-    },
-    {
-     "name": "4X #6",
+     "name": "เบอร์ 6 (4X)",
      "price": 8.0
     },
     {
-     "name": "4X #8",
+     "name": "เบอร์ 8 (4X)",
      "price": 8.0
     },
     {
-     "name": "3X #10",
+     "name": "เบอร์ 12 (3X)",
      "price": 8.0
     },
     {
-     "name": "3X #12",
-     "price": 8.0
-    },
-    {
-     "name": "3X #14",
-     "price": 8.0
-    },
-    {
-     "name": "3X #16",
+     "name": "เบอร์ 14 (3X)",
      "price": 8.0
     }
    ],
-   "note": "ราคาเป็นตัวละ (บาท) ต่อขนาด; บรรจุถุงละ 25 ตัว (5X #1/0), 50 ตัว (4X #1-#8, 3X #10), 100 ตัว (3X #12-#16)"
+   "note": "ราคาเป็นราคาต่อตัว (ราคา/ตัว) แยกตามเบอร์; จำนวนบรรจุต่อถุง: เบอร์ 1/0 = 25 ตัว, เบอร์ 2/4/6/8 = 50 ตัว, เบอร์ 12/14 = 100 ตัว"
   },
   {
-   "id": "1_mEoTJPyjdeJPgWdA0_ZIhgRGGFdBaWK",
-   "name": "HNCแบบกล่อง7",
+   "id": "19C9UBW6BoDLtCUdAX5Lox59bktIswu5v",
+   "name": "HNCแบบกล่อง8",
    "code": "",
    "noname": false,
-   "file": "HNCแบบกล่อง7.jpg.png",
+   "file": "HNCแบบกล่อง8.jpg",
    "group": "ตัวเบ็ด/ปลายสาย",
    "folder": "ตัวเบ็ด",
    "type": "เบ็ดสามทาง",
    "sub": "",
    "new": false,
    "open": false,
-   "date": "2026-06-12",
+   "date": "2026-11-11",
    "price": 50.0,
-   "note": "4pcs per pack, ราคาส่ง 50 บาทต่อแพ็ค, มีเบอร์ no.1 2 4 / 4x",
-   "retail": 80.0
+   "note": "ราคาส่ง 50 บาทต่อกล่อง 1 กล่องบรรจุ 4 ชิ้น"
   },
   {
    "id": "1HZhmXTPzTX0tlqXEvyR4i13oaZ2WkOGR",
@@ -18491,234 +18930,193 @@
    "retail": 450.0
   },
   {
-   "id": "1cfmyc66zKM_Kqlmp-fYDtE-r8DcBtdvx",
-   "name": "Aurora 5.6",
+   "id": "10xxxUTFuos_3SAO0SLPA4vGVsY4j-72-",
+   "name": "1794956729278",
    "code": "",
-   "noname": false,
-   "file": "Aurora 5.6 7.jpg",
+   "noname": true,
+   "file": "1794956729278.jpg",
    "group": "สินค้าเข้าใหม่",
    "folder": "สินค้าเข้าใหม่",
    "type": "สินค้าเข้าใหม่",
    "sub": "",
    "new": true,
    "open": false,
-   "date": "2026-10-07",
-   "price": 130.0,
-   "note": "ขนาด 5.6 ฟุต สีน้ำ สองก้าน ด้ามยาง ราคาต่อคัน"
+   "date": "2026-11-17",
+   "price": 45.0,
+   "note": "ราคาส่ง 45 บาท ต่อแพ็ค บรรจุ 7 ชิ้น (7 Pcs/Pack) ขนาด 2.8 นิ้ว มีหลายสี (RR5, RR6, RR7, RR15, RR17, RR20, RR21) ราคาเดียวกัน"
   },
   {
-   "id": "1y2va_o3VOzTNlvWHVNL-J5PipyFNST3M",
-   "name": "hjignc888",
+   "id": "1egflLyzaUPRjMckle5jWvkBqLxvE8euN",
+   "name": "1794956729501",
    "code": "",
-   "noname": false,
-   "file": "hjignc888ส่ง copy.jpg",
+   "noname": true,
+   "file": "1794956729501.jpg",
    "group": "สินค้าเข้าใหม่",
    "folder": "สินค้าเข้าใหม่",
    "type": "สินค้าเข้าใหม่",
    "sub": "",
    "new": true,
    "open": false,
-   "date": "2026-10-09",
+   "date": "2026-11-17",
    "options": [
     {
-     "name": "1.5g เบ็ดเบอร์ 10",
-     "price": 10.0
+     "name": "VARI 8.5G 4.5CM",
+     "price": 95.0
     },
     {
-     "name": "1.5g เบ็ดเบอร์ 13",
-     "price": 10.0
-    },
-    {
-     "name": "1.5g เบ็ดเบอร์ 15",
-     "price": 10.0
-    },
-    {
-     "name": "5g",
-     "price": 10.0
+     "name": "BIG FOUR",
+     "price": 75.0
     }
    ],
-   "note": "ราคาส่งตัวละ 10 บาท ทุกขนาด ขายยกแพ็ค 10 ตัวต่อขนาด"
+   "note": "VARI ราคาปลีก 125; BIG FOUR ราคาปลีก 110, มี 2 ขนาด (7cm/9g hook 3/0 และ 3.8cm/8g hook 1/0 OPT) แถมฟรี, สี BF-01 ถึง BF-06"
   },
   {
-   "id": "1MkI7XNvWpRzOO2SbaFuVK_wgojM-dFf2",
-   "name": "hkbluestrom",
+   "id": "1TBt1JUoCYZMtinpuXIiOmYuSvw2mlWgF",
+   "name": "1794956729537",
    "code": "",
-   "noname": false,
-   "file": "hkbluestrom ส่ง.jpg",
+   "noname": true,
+   "file": "1794956729537.jpg",
    "group": "สินค้าเข้าใหม่",
    "folder": "สินค้าเข้าใหม่",
    "type": "สินค้าเข้าใหม่",
    "sub": "",
    "new": true,
    "open": false,
-   "date": "2026-10-23",
-   "options": [
-    {
-     "name": "เบอร์ 16 (Size No.16, 35 pcs)",
-     "price": 180.0
-    },
-    {
-     "name": "เบอร์ 18 (Size No.18, 26 pcs)",
-     "price": 200.0
-    },
-    {
-     "name": "เบอร์ 20 (Size No.20, 18 pcs)",
-     "price": 200.0
-    }
-   ],
-   "note": "ราคาส่งต่อซอง/กล่อง; 1 แพ็คมี 10 กล่อง"
-  },
-  {
-   "id": "1Dn4EmyrRagQIX4R-EVHtLBeZFhD_VuNK",
-   "name": "LUAOD Lizard Mini",
-   "code": "",
-   "noname": false,
-   "file": "LUAOD Lizard Mini.jpg",
-   "group": "สินค้าเข้าใหม่",
-   "folder": "สินค้าเข้าใหม่",
-   "type": "สินค้าเข้าใหม่",
-   "sub": "",
-   "new": true,
-   "open": false,
-   "date": "2026-10-23",
-   "price": 85.0,
-   "note": "ยาว 3.2 ซม. น้ำหนัก 6 กรัม ตะขอ BKK #1 ในตะกั่ว 10 กรัม ปรับได้",
-   "retail": 120.0
-  },
-  {
-   "id": "1EJcRiApkms9Ct6tDcu5PODYRk0gcWElu",
-   "name": "LUBigfrog New",
-   "code": "",
-   "noname": false,
-   "file": "LUBigfrog New.jpg",
-   "group": "สินค้าเข้าใหม่",
-   "folder": "สินค้าเข้าใหม่",
-   "type": "สินค้าเข้าใหม่",
-   "sub": "",
-   "new": true,
-   "open": false,
-   "date": "2026-10-09",
-   "price": 70.0,
-   "note": "ราคาส่งซื้อ 1 ตัว 70 บาท; ซื้อ 100 ตัว ลดเหลือตัวละ 65 บาท",
-   "retail": 100.0
-  },
-  {
-   "id": "1qIiHZLeN3eOTdSDo82Wk6Z2m5gDYpQfA",
-   "name": "lucnxvortex",
-   "code": "",
-   "noname": false,
-   "file": "lucnxvortexส่ง copy.jpg",
-   "group": "สินค้าเข้าใหม่",
-   "folder": "สินค้าเข้าใหม่",
-   "type": "สินค้าเข้าใหม่",
-   "sub": "",
-   "new": true,
-   "open": false,
-   "date": "2026-10-09",
-   "price": 70.0,
-   "note": "มี 5 สี: GREEN VT1, SKYBLUE VT2, ORANGE VT3, BLACKPINK VT4, GRAY VT5; HOOK 1/0, SIZE 3.7 CM, WEIGHT 8 G",
-   "retail": 100.0
-  },
-  {
-   "id": "1u2Z2fYY14l4Giv8spkKReia__9xVAg75",
-   "name": "luhunterlufrog",
-   "code": "",
-   "noname": false,
-   "file": "luhunterlufrogส่ง.jpg",
-   "group": "สินค้าเข้าใหม่",
-   "folder": "สินค้าเข้าใหม่",
-   "type": "สินค้าเข้าใหม่",
-   "sub": "",
-   "new": true,
-   "open": false,
-   "date": "2026-10-13",
-   "note": "ราคาส่งขั้นบันไดตามจำนวน: 10 ตัวขึ้นไป 85, 50 ตัวขึ้นไป 80, 100 ตัวขึ้นไป 75, 500 ตัวขึ้นไป 70; มีหลายสี (GRAY, PINK, GREEN, YELLOW, ORANGE, BLACK) ราคาเดียวกัน",
+   "date": "2026-11-17",
+   "price": 90.0,
+   "note": "สินค้าประจำสัปดาห์นี้ มีหลายสี/รุ่น (SNJR-01/02/03/12/13/16 และ SN-01/02/03/12/13/16) ราคาเดียวกัน รับออเดอร์ผ่านไลน์ 17 พ.ย.69 เวลา 08.00-17.00 น.",
    "retail": 125.0
   },
   {
-   "id": "11XX8ufV3wqvsd3VC0RG4oV3AmsQc9NUF",
-   "name": "lujumไทฟ่อน",
+   "id": "1KSmr_LVO8WgLYedLt0RxdT3Xl3LzGfF1",
+   "name": "1794956730071",
    "code": "",
-   "noname": false,
-   "file": "lujumไทฟ่อนส่ง.jpg",
+   "noname": true,
+   "file": "1794956730071.jpg",
    "group": "สินค้าเข้าใหม่",
    "folder": "สินค้าเข้าใหม่",
    "type": "สินค้าเข้าใหม่",
    "sub": "",
    "new": true,
    "open": false,
-   "date": "2026-10-09",
+   "date": "2026-11-17",
+   "price": 140.0,
+   "options": [
+    {
+     "name": "PE2 0.24mm 30lbs",
+     "price": 140.0
+    },
+    {
+     "name": "PE3 0.34mm 40lbs",
+     "price": 140.0
+    }
+   ],
+   "note": "150 เมตร ตึก 8; มีสายฟลูโอคาร์บอน Armando 30M แยก: #20lbs 0.40mm=200, #30lbs 0.50mm=200 (ซื้อ 250 ตัว ลดเหลือ 250), #40lbs 0.55mm=250, #50lbs 0.60mm=250 (ซื้อ 300 ตัว ลดเหลือ 300)",
+   "retail": 180.0
+  },
+  {
+   "id": "1ZtWqKKI1XCPFZeOiwvxih6gj8A846bMo",
+   "name": "1794956730607",
+   "code": "",
+   "noname": true,
+   "file": "1794956730607.jpg",
+   "group": "สินค้าเข้าใหม่",
+   "folder": "สินค้าเข้าใหม่",
+   "type": "สินค้าเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-11-17",
+   "options": [
+    {
+     "name": "Bermuda X8 150m Multi colour",
+     "price": 130.0
+    },
+    {
+     "name": "Revolution X9 100m",
+     "price": 220.0
+    }
+   ],
+   "note": "Bermuda X8 ราคาส่ง 130 บาท; Revolution X9 ราคาขาย/PRICE 300 บาท, ทุกขนาดพิเศษ 220 บาท (ขายยกกล่อง 6 ม้วนต่อกล่อง)"
+  },
+  {
+   "id": "1y10VmzFbGrbHEwUOTeDOn0mMAkGmGruq",
+   "name": "1794956731019",
+   "code": "",
+   "noname": true,
+   "file": "1794956731019.jpg",
+   "group": "สินค้าเข้าใหม่",
+   "folder": "สินค้าเข้าใหม่",
+   "type": "สินค้าเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-11-17",
+   "options": [
+    {
+     "name": "Riffel 30lbs 0.43mm",
+     "price": 40.0
+    },
+    {
+     "name": "Riffel 40lbs 0.50mm",
+     "price": 40.0
+    },
+    {
+     "name": "Riffel 50lbs 0.60mm",
+     "price": 40.0
+    },
+    {
+     "name": "XENON 30lb",
+     "price": 80.0
+    },
+    {
+     "name": "XENON 40lb",
+     "price": 100.0
+    },
+    {
+     "name": "XENON 50lb",
+     "price": 120.0
+    },
+    {
+     "name": "XENON 60lb",
+     "price": 120.0
+    }
+   ],
+   "note": "Riffel ราคาขายหน้าร้าน 60 บาท ความยาว 50 เมตร; XENON ราคาส่งพิเศษ ความยาว 100 เมตร"
+  },
+  {
+   "id": "1-8GlIlf2vX6psH4pwreK1Awl05hA2wQC",
+   "name": "1794956731378",
+   "code": "",
+   "noname": true,
+   "file": "1794956731378.jpg",
+   "group": "สินค้าเข้าใหม่",
+   "folder": "สินค้าเข้าใหม่",
+   "type": "สินค้าเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-11-17",
+   "price": 900.0,
+   "note": "Length 6'8, Line wt 10-20lb, Lure wt 9-35g; สินค้าในรูปอีกตัว Riffel Warfang ราคาส่ง 490",
+   "retail": 1200.0
+  },
+  {
+   "id": "1h55CVXxXbWg4RN6TqizaqKMxL5s2nHwP",
+   "name": "luppkTANKO",
+   "code": "",
+   "noname": false,
+   "file": "luppkTANKOส่ง.png",
+   "group": "สินค้าเข้าใหม่",
+   "folder": "สินค้าเข้าใหม่",
+   "type": "สินค้าเข้าใหม่",
+   "sub": "",
+   "new": true,
+   "open": false,
+   "date": "2026-11-17",
    "price": 85.0,
-   "note": "ซื้อสินค้า 100 ชิ้นขึ้นไป ราคาส่ง 80 บาท",
+   "note": "Size 3.8 cm, Weight 8 g, Hook OPT 1/0; มี 5 สี (#01 แดงเหลือง, #02 แดงน้ำเงิน, #03 ฟ้าเขียว, #04 เขียวเหลือง, #05 ส้มฟ้า) ราคาเดียวกัน",
    "retail": 120.0
-  },
-  {
-   "id": "1nUwWpUSl0jz331WPIcZSrQqWs1Z2KhtJ",
-   "name": "lusaionกิวเต้",
-   "code": "",
-   "noname": false,
-   "file": "lusaionกิวเต้ส่ง.jpg",
-   "group": "สินค้าเข้าใหม่",
-   "folder": "สินค้าเข้าใหม่",
-   "type": "สินค้าเข้าใหม่",
-   "sub": "",
-   "new": true,
-   "open": false,
-   "date": "2026-10-23",
-   "price": 100.0,
-   "note": "น้ำหนัก 7 กรัม, เบ็ด 1/0, ขนาด 4 ซม.",
-   "retail": 125.0
-  },
-  {
-   "id": "1VnLD5Np99GGeSiZBiL6cARmi5S4KgPy0",
-   "name": "luusasigka",
-   "code": "",
-   "noname": false,
-   "file": "luusasigka.jpg",
-   "group": "สินค้าเข้าใหม่",
-   "folder": "สินค้าเข้าใหม่",
-   "type": "สินค้าเข้าใหม่",
-   "sub": "",
-   "new": true,
-   "open": false,
-   "date": "2026-10-09",
-   "price": 110.0,
-   "note": "ขนาด 4cm น้ำหนัก 8.5g ตะขอ 1/0 BPO มี 8 สี (Purple, Blue, Yellow, Green, Purple Green, Red Blue, Pink, Orange) ราคาเดียวกัน",
-   "retail": 140.0
-  },
-  {
-   "id": "18j8YeOdw4Dl0OMNNUp9G_Yf7qbqAat2C",
-   "name": "luzeenannระกา",
-   "code": "",
-   "noname": false,
-   "file": "luzeenannระกาส่ง.jpg",
-   "group": "สินค้าเข้าใหม่",
-   "folder": "สินค้าเข้าใหม่",
-   "type": "สินค้าเข้าใหม่",
-   "sub": "",
-   "new": true,
-   "open": false,
-   "date": "2026-10-14",
-   "price": 65.0,
-   "note": "ขนาด 3.5 cm น้ำหนัก 6.6 g เหยื่อจิ๊ก หัวระกา สีไม่ซ้ำกัน มี 6 สี (R1-R6)",
-   "retail": 95.0
-  },
-  {
-   "id": "1TZNTbf731g44jvkB2r_DfqOZXbspBbfk",
-   "name": "luzonethai",
-   "code": "",
-   "noname": false,
-   "file": "luzonethai.jpg",
-   "group": "สินค้าเข้าใหม่",
-   "folder": "สินค้าเข้าใหม่",
-   "type": "สินค้าเข้าใหม่",
-   "sub": "",
-   "new": true,
-   "open": false,
-   "date": "2026-10-09",
-   "price": 65.0,
-   "note": "SIZE 3.7 cm, WEIGHT 7 g, HOOK 1/0",
-   "retail": 100.0
   }
  ],
  "skipped": [
